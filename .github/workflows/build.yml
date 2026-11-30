@@ -32,8 +32,6 @@ jobs:
         run: npm run lint app/
     
   build:
-    env:
-      NODE_ENV: production
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
