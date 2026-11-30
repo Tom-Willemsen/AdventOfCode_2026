@@ -1,4 +1,4 @@
-use anyhow::{Result};
+use anyhow::Result;
 
 fn calculate(_raw_inp: &str) -> Result<(i32, i32)> {
     let p1 = 0;
