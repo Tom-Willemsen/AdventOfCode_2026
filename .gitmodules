@@ -1,0 +1,3 @@
+[submodule "aoc2026_wasm/inputs"]
+	path = aoc2026_wasm/inputs
+	url = https://github.com/Tom-Willemsen/AdventOfCode_2026_inputs
