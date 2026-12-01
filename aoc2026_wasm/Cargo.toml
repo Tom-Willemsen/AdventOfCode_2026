@@ -8,8 +8,8 @@ anyhow = { version = "1.0", default-features=false }
 clap = { version = "4", features = ["derive"] }
 wasm-bindgen = "0.2"
 wasm-bindgen-rayon = "1.3"
-rayon = "1.11"
-
+rayon = "1.12"
+ahash = "0.8"
 
 [lib]
 crate-type = ["lib", "cdylib"]
