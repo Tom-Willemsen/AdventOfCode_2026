@@ -7,6 +7,8 @@ mod impl_2026_05;
 mod impl_2026_06;
 mod impl_2026_07;
 mod impl_2026_08;
+// mod impl_2026_09;
+mod impl_2026_10;
 
 pub use wasm_bindgen_rayon::init_thread_pool;
 
@@ -24,6 +26,8 @@ pub fn run_day(day: u32, input: &str) -> String {
         6 => impl_2026_06::run_2026_06(input),
         7 => impl_2026_07::run_2026_07(input),
         8 => impl_2026_08::run_2026_08(input),
+        // 9 => impl_2026_09::run_2026_09(input),
+        10 => impl_2026_10::run_2026_10(input),
         _ => Err(anyhow!("No solution for that day yet")),
     };
 
